@@ -1,0 +1,112 @@
+.insights-page {
+  overflow-x: hidden;
+}
+
+.insights-page .page-banner::before {
+  background:
+    linear-gradient(rgba(18, 38, 63, 0.84), rgba(18, 38, 63, 0.9)),
+    url("../img/optimized/insights-banner.jpg") center / cover no-repeat;
+}
+
+.insights-industries {
+  background: #fff;
+}
+
+.insights-section-title {
+  max-width: none;
+  margin: 0 0 40px;
+  text-align: left;
+  color: var(--clr-ink);
+  font-size: 32px;
+  line-height: 1.2;
+  text-transform: none;
+}
+
+.industry-card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
+  gap: 24px;
+}
+
+.industry-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--clr-line);
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 4px 18px rgba(18, 38, 63, 0.06);
+}
+
+.industry-card img {
+  width: 100%;
+  height: 220px;
+  border-radius: 12px 12px 0 0;
+  object-fit: cover;
+}
+
+.industry-card-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 24px;
+}
+
+.industry-card-label {
+  margin-bottom: 10px;
+  color: var(--primary);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+.industry-card h3 {
+  margin-bottom: 10px;
+  color: var(--clr-ink);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.35;
+  text-transform: none;
+}
+
+.industry-card-body > p:last-child {
+  margin: 0;
+  color: var(--clr-text-soft);
+  font-size: 15px;
+  line-height: 1.65;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .industry-card {
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+  }
+
+  .industry-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 26px rgba(18, 38, 63, 0.1);
+  }
+}
+
+@media (max-width: 1023px) {
+  .industry-card-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 767px) {
+  .insights-section-title {
+    margin-bottom: 28px;
+    font-size: 32px;
+  }
+
+  .industry-card-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .industry-card img {
+    height: 220px;
+  }
+}
